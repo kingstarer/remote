@@ -1,5 +1,7 @@
 # remote — 局域网远程控制工具
 
+简体中文 · [English](README.en.md)
+
 > 让控制机上的命令行或 AI agent，像操作本机一样操作同一局域网内的另一台 Windows 机器：执行命令、读写文件、跑长任务、截图。
 
 ## 这是什么，什么时候用
@@ -211,4 +213,4 @@ go test ./...
 
 ## 许可
 
-MIT，见 [LICENSE](LICENSE)。© 2026 kingstarer
+MIT —— 与 DeepSeek 代码仓库相同的协议。见 [LICENSE](LICENSE)。© 2026 kingstarer
