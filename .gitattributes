@@ -1,0 +1,8 @@
+# 行尾：仓库里一律存 LF，检出也用 LF。gofmt 只认 LF，混着 CRLF 会让 `gofmt -l`
+# 把几十个文件都列成「未格式化」。本仓库没有 .cmd/.bat，不存在「批处理必须 CRLF」的例外。
+* text=auto eol=lf
+
+# 嵌入的 Windows 版本资源是二进制，任何行尾转换都会把它损坏
+*.syso binary
+*.exe  binary
+*.zip  binary

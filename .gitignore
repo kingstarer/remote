@@ -1,0 +1,7 @@
+# 根目录构建产物（可重建，不入库）
+/remote.exe
+/remoted.exe
+# 技能打包的二进制不入库（体积大、每次重建都变）；另行分发，或从源码 go build
+skills/remote/bin/*.exe
+# skill archives from pack-skill.py (rebuildable, not tracked)
+dist/
